@@ -1,0 +1,395 @@
+{
+  "userStores": {
+    "moulimohit@gmail.com": {
+      "mockCustomers": [
+        {
+          "id": "CUST-1783483918354",
+          "name": "Mohit",
+          "contact": "moulimohit@gmail.com",
+          "phone": "9949963560",
+          "address": "a",
+          "status": "Active",
+          "spent": "₹2,000"
+        }
+      ],
+      "mockProducts": [
+        {
+          "id": "PROD-8572",
+          "name": "pen",
+          "category": "Furniture",
+          "price": "200",
+          "stock": 0,
+          "status": "Out of Stock",
+          "image": ""
+        }
+      ],
+      "mockOrders": [
+        {
+          "id": "ORD-1783485793105",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "date": "2026-07-08",
+          "total": 200,
+          "status": "Processing",
+          "payment": "Paid"
+        },
+        {
+          "id": "ORD-1783485913711",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "date": "2026-07-08",
+          "total": 200,
+          "status": "Processing",
+          "payment": "Paid"
+        },
+        {
+          "id": "ORD-1783485914163",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "date": "2026-07-08",
+          "total": 200,
+          "status": "Processing",
+          "payment": "Paid"
+        },
+        {
+          "id": "ORD-1783485914322",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "date": "2026-07-08",
+          "total": 200,
+          "status": "Processing",
+          "payment": "Paid"
+        },
+        {
+          "id": "ORD-1783485914496",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "date": "2026-07-08",
+          "total": 200,
+          "status": "Processing",
+          "payment": "Paid"
+        },
+        {
+          "id": "ORD-1783485914677",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "date": "2026-07-08",
+          "total": 200,
+          "status": "Processing",
+          "payment": "Paid"
+        },
+        {
+          "id": "ORD-1783485914902",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "date": "2026-07-08",
+          "total": 200,
+          "status": "Processing",
+          "payment": "Paid"
+        },
+        {
+          "id": "ORD-1783485924129",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "date": "2026-07-08",
+          "total": 200,
+          "status": "Processing",
+          "payment": "Paid"
+        },
+        {
+          "id": "ORD-1783485924289",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "date": "2026-07-08",
+          "total": 200,
+          "status": "Processing",
+          "payment": "Paid"
+        },
+        {
+          "id": "ORD-1783485924515",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "date": "2026-07-08",
+          "total": 200,
+          "status": "Processing",
+          "payment": "Paid"
+        },
+        {
+          "id": "ORD-1783485941642",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "date": "2026-07-08",
+          "total": 200,
+          "status": "Processing",
+          "payment": "Paid"
+        },
+        {
+          "id": "ORD-1783485942195",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "date": "2026-07-08",
+          "total": 200,
+          "status": "Processing",
+          "payment": "Paid"
+        },
+        {
+          "id": "ORD-1783485942356",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "date": "2026-07-08",
+          "total": 200,
+          "status": "Processing",
+          "payment": "Paid"
+        },
+        {
+          "id": "ORD-1783485942555",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "date": "2026-07-08",
+          "total": 200,
+          "status": "Processing",
+          "payment": "Paid"
+        },
+        {
+          "id": "ORD-1783485946859",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "date": "2026-07-08",
+          "total": 200,
+          "status": "Processing",
+          "payment": "Paid"
+        },
+        {
+          "id": "ORD-1783485947021",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "date": "2026-07-08",
+          "total": 200,
+          "status": "Processing",
+          "payment": "Paid"
+        },
+        {
+          "id": "ORD-1783485947253",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "date": "2026-07-08",
+          "total": 200,
+          "status": "Processing",
+          "payment": "Paid"
+        },
+        {
+          "id": "ORD-1783486057861",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "date": "2026-07-08",
+          "total": 200,
+          "status": "Processing",
+          "payment": "Paid"
+        }
+      ],
+      "mockBilling": [
+        {
+          "id": "INV-2026-3105",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "amount": 200,
+          "date": "2026-07-08",
+          "status": "Paid",
+          "orderId": "ORD-1783485793105"
+        },
+        {
+          "id": "INV-2026-3711",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "amount": 200,
+          "date": "2026-07-08",
+          "status": "Paid",
+          "orderId": "ORD-1783485913711"
+        },
+        {
+          "id": "INV-2026-4163",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "amount": 200,
+          "date": "2026-07-08",
+          "status": "Paid",
+          "orderId": "ORD-1783485914163"
+        },
+        {
+          "id": "INV-2026-4322",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "amount": 200,
+          "date": "2026-07-08",
+          "status": "Paid",
+          "orderId": "ORD-1783485914322"
+        },
+        {
+          "id": "INV-2026-4496",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "amount": 200,
+          "date": "2026-07-08",
+          "status": "Paid",
+          "orderId": "ORD-1783485914496"
+        },
+        {
+          "id": "INV-2026-4677",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "amount": 200,
+          "date": "2026-07-08",
+          "status": "Paid",
+          "orderId": "ORD-1783485914677"
+        },
+        {
+          "id": "INV-2026-4902",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "amount": 200,
+          "date": "2026-07-08",
+          "status": "Paid",
+          "orderId": "ORD-1783485914902"
+        },
+        {
+          "id": "INV-2026-4129",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "amount": 200,
+          "date": "2026-07-08",
+          "status": "Paid",
+          "orderId": "ORD-1783485924129"
+        },
+        {
+          "id": "INV-2026-4289",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "amount": 200,
+          "date": "2026-07-08",
+          "status": "Paid",
+          "orderId": "ORD-1783485924289"
+        },
+        {
+          "id": "INV-2026-4515",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "amount": 200,
+          "date": "2026-07-08",
+          "status": "Paid",
+          "orderId": "ORD-1783485924515"
+        },
+        {
+          "id": "INV-2026-1642",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "amount": 200,
+          "date": "2026-07-08",
+          "status": "Paid",
+          "orderId": "ORD-1783485941642"
+        },
+        {
+          "id": "INV-2026-2195",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "amount": 200,
+          "date": "2026-07-08",
+          "status": "Paid",
+          "orderId": "ORD-1783485942195"
+        },
+        {
+          "id": "INV-2026-2356",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "amount": 200,
+          "date": "2026-07-08",
+          "status": "Paid",
+          "orderId": "ORD-1783485942356"
+        },
+        {
+          "id": "INV-2026-2555",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "amount": 200,
+          "date": "2026-07-08",
+          "status": "Paid",
+          "orderId": "ORD-1783485942555"
+        },
+        {
+          "id": "INV-2026-6859",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "amount": 200,
+          "date": "2026-07-08",
+          "status": "Paid",
+          "orderId": "ORD-1783485946859"
+        },
+        {
+          "id": "INV-2026-7021",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "amount": 200,
+          "date": "2026-07-08",
+          "status": "Paid",
+          "orderId": "ORD-1783485947021"
+        },
+        {
+          "id": "INV-2026-7253",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "amount": 200,
+          "date": "2026-07-08",
+          "status": "Paid",
+          "orderId": "ORD-1783485947253"
+        },
+        {
+          "id": "INV-2026-7862",
+          "customer": "Mohit",
+          "customerEmail": "moulimohit@gmail.com",
+          "amount": 200,
+          "date": "2026-07-08",
+          "status": "Paid",
+          "orderId": "ORD-1783486057861"
+        }
+      ],
+      "profile": {
+        "fullName": "Mohit 99",
+        "email": "moulimohit@gmail.com",
+        "businessName": "arm",
+        "businessType": "Fashion & Apparel",
+        "address": "anakapalli"
+      }
+    },
+    "seller@demo.com": {
+      "mockCustomers": [],
+      "mockProducts": [
+        {
+          "id": "PROD-1783483336350",
+          "name": "test"
+        }
+      ],
+      "mockOrders": [],
+      "mockBilling": []
+    }
+  },
+  "sellerApplications": {
+    "moulimohit@gmail.com": {
+      "fullName": "Mohit 99",
+      "email": "moulimohit@gmail.com",
+      "phone": "9994996536",
+      "city": "anakapalli",
+      "businessName": "arm",
+      "businessType": "Fashion & Apparel",
+      "gstNumber": "",
+      "monthlyRevenue": "₹10,000 - ₹50,000",
+      "yearsInBusiness": "1-3 years",
+      "productCount": "10-50",
+      "hasApplied": true,
+      "isApproved": true,
+      "appliedAt": "2026-07-08T03:46:45.096Z"
+    }
+  },
+  "slugToEmail": {
+    "demo-store": "demo@business.com",
+    "arm": "moulimohit@gmail.com"
+  }
+}
